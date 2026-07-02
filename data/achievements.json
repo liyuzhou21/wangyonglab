@@ -1,0 +1,125 @@
+{
+  "lastUpdated": "2026-07-02",
+  "items": [
+    {
+      "id": "mercury-2025",
+      "year": "2025",
+      "date": "2025-12-05",
+      "type": "科研进展",
+      "title": "深海微生物汞转化研究取得新进展",
+      "subtitle": "Genomic potential for mercury biotransformation in marine sediments",
+      "summary": "团队联合多家单位分析从陆坡到深渊带海洋沉积物中的汞生物转化潜力，揭示深海微生物在汞甲基化与去甲基化中的关键作用。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/93/0f/4f88c47a43098d9a42f5adf110bd/54a331a2-7ad5-4a38-b557-c207f60e1272.jpg",
+      "imageAlt": "研究地点地理分布图",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2025/1205/c4331a287561/page.htm",
+      "paperUrl": "https://www.nature.com/articles/s41467-025-63808-1",
+      "tags": [
+        "Nature Communications",
+        "汞循环",
+        "深渊沉积物",
+        "宏基因组"
+      ]
+    },
+    {
+      "id": "seasonal-2025",
+      "year": "2025",
+      "date": "2025-11-28",
+      "type": "科研进展",
+      "title": "揭示深海“土著”微生物的季节性代谢规律",
+      "subtitle": "Seasonal variability in community structure and metabolism of active deep-sea microorganisms",
+      "summary": "团队利用自主研发的深海原位核酸采集系统，对南海约1000米水深微生物群落开展环境基因组和转录组学比较分析。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/2b/ce/cb896e9a45a287e5b519451ba67c/5deecb63-41a3-4a10-8917-a6252e963fb9.jpg",
+      "imageAlt": "南海深海微生物系统发育结构及季节丰度变化图",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2025/1128/c4331a287240/page.htm",
+      "paperUrl": "https://doi.org/10.1093/ismejo/wraf214",
+      "tags": [
+        "The ISME Journal",
+        "MISNAC",
+        "原位RNA",
+        "季节变化"
+      ]
+    },
+    {
+      "id": "sampling-2025",
+      "year": "2025",
+      "date": "2025-06-11",
+      "type": "科研进展",
+      "title": "不同采样方法下的深海微生物转录差异比较",
+      "subtitle": "Transcriptional Difference of Deep-Sea Microorganisms under Different Sampling Methods",
+      "summary": "团队研发 MISNAC 与 ISMIFF 两类深海原位采样技术，用于减少传统采样过程中的转录扰动，提高深海微生物转录组保真度。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/22/8f/67f0b6f14d1688902a5c2b2350f4/b38dd902-80c2-4815-a585-4ac82f6d5019.jpg",
+      "imageAlt": "MISNAC、ISMIFF、ISMIFU 与 Niskin 采样方法比较图",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2025/0611/c4331a272493/page.htm",
+      "paperUrl": "https://pubs.acs.org/doi/10.1021/acs.est.4c05624",
+      "tags": [
+        "Environmental Science & Technology",
+        "原位采样",
+        "宏转录组",
+        "深海装备"
+      ]
+    },
+    {
+      "id": "lab-2025",
+      "year": "2025",
+      "date": "2025-06-13",
+      "type": "平台建设",
+      "title": "深圳市海洋生态前沿技术重点实验室",
+      "subtitle": "Marine Ecology Frontier Technology Key Laboratory of Shenzhen",
+      "summary": "重点实验室聚焦海洋生态原位监测、海洋基因功能挖掘、海洋碳汇与污染检测、水下软体机器人探测等方向。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/f2/95/78daa67d4a44b41297ce68c7a62a/ef5f1fd9-cdb8-4599-9e45-add862045079.png",
+      "imageAlt": "实验室设备建设图片合集",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2025/0613/c4330a273037/page.htm",
+      "paperUrl": "",
+      "tags": [
+        "重点实验室",
+        "原位监测",
+        "设备建设",
+        "技术转化"
+      ]
+    },
+    {
+      "id": "challenger-2022",
+      "year": "2022",
+      "date": "2022-04-18",
+      "type": "科研进展",
+      "title": "挑战者深渊沉积物微生物组研究",
+      "subtitle": "Microbiomes in the Challenger Deep slope and bottom-axis sediments",
+      "summary": "团队与合作者研究挑战者深渊沉积物中微生物的基因组特点、生态潜能和物种新颖性，为深渊微生物生态功能研究提供重要范式。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/6a/d1/20a2357741f8b518609e915db491/318fb489-79e7-4004-9af8-b3c29cf9c02a.jpg",
+      "imageAlt": "挑战者深渊采样站位及微生物组新颖性概述图",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2022/0418/c4333a53433/page.htm",
+      "paperUrl": "https://www.nature.com/articles/s41467-022-29144-4",
+      "tags": [
+        "Nature Communications",
+        "挑战者深渊",
+        "宏基因组",
+        "深渊生态"
+      ]
+    },
+    {
+      "id": "cold-seep-2022",
+      "year": "2022",
+      "date": "2022-09-04",
+      "type": "合作成果",
+      "title": "全球深海冷泉存在大量伴生固氮菌",
+      "subtitle": "Phylogenetically and catabolically diverse diazotrophs reside in deep-sea cold seep sediments",
+      "summary": "团队及合作者利用全球不同冷泉站点宏基因组和宏转录组数据，发现冷泉沉积物中存在系统发育多样的固氮酶基因。",
+      "image": "https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/cf/0b/38b30b0d4574853119d5237f7db9/8ec65a90-b9d9-4265-8122-c3a3d2435c22.png",
+      "imageAlt": "冷泉沉积物固氮酶铁蛋白基因 nifH 系统发育树",
+      "source": "清华大学深圳国际研究生院海洋工程研究院",
+      "sourceUrl": "https://ioe.sigs.tsinghua.edu.cn/2022/0904/c4331a57671/page.htm",
+      "paperUrl": "https://www.nature.com/articles/s41467-022-32503-w",
+      "tags": [
+        "Nature Communications",
+        "冷泉",
+        "固氮菌",
+        "宏转录组"
+      ]
+    }
+  ]
+}

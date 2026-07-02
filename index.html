@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="清华王勇课题组：Deep-sea microbial ecology, in-situ observation technologies, featured publications and research updates." />
+  <title>清华王勇课题组 | Deep-sea Microbial Ecology & In-situ Observation</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="tech-bg" aria-hidden="true">
+    <div class="tech-grid"></div>
+    <div class="tech-scan"></div>
+    <div class="tech-orb tech-orb-a"></div>
+    <div class="tech-orb tech-orb-b"></div>
+    <div class="tech-orb tech-orb-c"></div>
+    <svg class="tech-network" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="networkLine" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="rgba(105,237,240,.02)" />
+          <stop offset=".5" stop-color="rgba(105,237,240,.32)" />
+          <stop offset="1" stop-color="rgba(93,42,134,.10)" />
+        </linearGradient>
+      </defs>
+      <path d="M74 670C210 520 330 540 442 392S660 150 830 280s246 270 520 120" />
+      <path d="M0 238c194 84 327 64 398-60s177-120 318 12 272 164 390 78 218-92 334-18" />
+      <path d="M160 820c180-200 390-210 630-30s420 120 650-110" />
+      <circle cx="442" cy="392" r="5" />
+      <circle cx="830" cy="280" r="5" />
+      <circle cx="1098" cy="268" r="4" />
+      <circle cx="716" cy="190" r="4" />
+      <circle cx="790" cy="790" r="5" />
+    </svg>
+    <div class="particle-layer" data-particle-layer></div>
+  </div>
+  <div class="progress-line" data-progress></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="清华王勇课题组首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <path d="M32 5c12 0 22 9.7 22 21.7C54 43 32 59 32 59S10 43 10 26.7C10 14.7 20 5 32 5Z" fill="currentColor" opacity=".16"/>
+          <path d="M17 34c6.5-4.8 13-4.8 19.4-.2 3.6 2.6 7.2 2.7 10.9.3" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M19 25.5c5.8-3.4 11.2-3.2 16.2.2 3.2 2.1 6.5 2.3 9.9.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".7"/>
+        </svg>
+      </span>
+      <span>
+        <strong>清华王勇课题组</strong>
+        <small>Deep-sea Microbial Ecology Lab</small>
+      </span>
+    </a>
+
+    <button class="menu-btn" data-menu-btn aria-label="打开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" data-nav aria-label="主导航">
+      <a href="#mentor">导师 Mentor</a><a href="#about">课题组 Lab</a>
+      <a href="#research">研究 Research</a>
+      <a href="#gallery">成果 Highlights</a>
+      <a href="#live">动态 Updates</a>
+      <a href="#platform">平台 Platform</a>
+      <a href="#join">加入 Join</a>
+      <a class="nav-cta" href="#contact">联系 Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <svg viewBox="0 0 1440 860" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2d1558"/>
+              <stop offset=".45" stop-color="#083f68"/>
+              <stop offset="1" stop-color="#009ca7"/>
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="860" fill="url(#ocean)"/>
+          <path d="M0 590c160-74 312-74 456 0 139 72 284 72 434-2 191-94 374-85 550 28v244H0Z" fill="rgba(255,255,255,.12)"/>
+          <path d="M0 688c176-46 346-42 510 12 170 56 340 50 510-18 166-66 306-54 420 36v142H0Z" fill="rgba(255,255,255,.07)"/>
+          <path d="M105 145c119 28 231 28 337 0s211-28 316 0 207 28 307 0 189-28 266 0" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+          <path d="M112 223c137 32 259 32 366 0s215-32 322 0 209 32 306 0 172-32 222 0" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="1"/>
+          <path d="M128 306c126 24 244 24 354 0s220-24 330 0 214 24 313 0 172-24 204 0" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">清华大学深圳国际研究生院 · 海洋工程研究院</p>
+          <h1>以原位观测技术理解真实深海微生物生态</h1>
+          <p class="hero-en-title">Understanding deep-sea microbial ecology through in-situ observation technologies</p>
+          <p class="lead">
+            课题组围绕深海微生物生态、海洋元素循环、原位采样监测装备与海洋生态前沿技术，连接深海科学问题与工程装备创新。<br>
+            <span class="en-line">The lab integrates deep-sea microbial ecology, biogeochemical cycles, in-situ sampling systems and marine ecological engineering.</span>
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#gallery">查看成果轮播<br><span>Featured Highlights</span></a>
+            <a class="button ghost" href="#live">最新成果动态<br><span>Latest Updates</span></a>
+          </div>
+
+          <div class="tech-status-panel" aria-label="Research technology indicators">
+            <div><span>IN-SITU</span><strong>Observation</strong></div>
+            <div><span>MULTI-OMICS</span><strong>Analysis</strong></div>
+            <div><span>DEEP SEA</span><strong>Monitoring</strong></div>
+          </div>
+        </div>
+
+        <aside class="hero-panel mentor-hero-card">
+          <div class="panel-top">
+            <span class="live-pill"><i></i> Authorized Profile</span>
+            <span data-last-updated>加载中</span>
+          </div>
+          <figure class="mentor-photo-wrap">
+            <img class="mentor-photo" src="https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/d7/3e/294045a64e4fab6aec37b944e327/5133edd5-8080-480d-9298-d918b8e5b7f0.jpg" alt="王勇教授官网照片" />
+            <figcaption>导师官网授权照片 · Authorized official portrait</figcaption>
+          </figure>
+          <div class="mentor-title-row">
+            <div>
+              <p class="card-kicker">Principal Investigator</p>
+              <h2>王勇 教授 <small>Prof. Yong Wang</small></h2>
+            </div>
+            <span class="mentor-badge">PI</span>
+          </div>
+          <p>教授、博士生导师，清华大学深圳国际研究生院海洋工程研究院副院长。长期从事深海环境微生物基因组学研究和原位生态监测设备研发。<br><span class="en-line">Professor, doctoral supervisor and Vice Dean of the Institute of Ocean Engineering, focusing on deep-sea microbial genomics and in-situ ecological monitoring systems.</span></p>
+          <dl>
+            <div><dt>研究领域 Research Area</dt><dd>海洋生态与环境 · Marine Ecology & Environment</dd></div>
+            <div><dt>办公地址 Office</dt><dd>深圳市南山区西丽大学城清华海洋楼 1406</dd></div>
+            <div><dt>邮箱 Email</dt><dd><a href="mailto:wangyong@sz.tsinghua.edu.cn">wangyong@sz.tsinghua.edu.cn</a></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="团队概览">
+      <article><span>核心方向</span><strong>深海微生物生态</strong></article>
+      <article><span>技术特色</span><strong>原位采样 / 监测装备</strong></article>
+      <article><span>科研平台</span><strong>深圳市重点实验室</strong></article>
+    </section>
+
+    <section class="section mentor-section" id="mentor">
+      <div class="mentor-profile">
+        <div class="mentor-profile-image">
+          <img src="https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/d7/3e/294045a64e4fab6aec37b944e327/5133edd5-8080-480d-9298-d918b8e5b7f0.jpg" alt="王勇教授官网照片" loading="lazy" />
+          <div class="photo-note">Authorized official profile photo</div>
+        </div>
+        <div class="mentor-profile-copy">
+          <p class="eyebrow">Mentor Profile</p>
+          <h2>导师介绍 <span>Principal Investigator</span></h2>
+          <p class="mentor-lead">
+            王勇教授，博士生导师，现任清华大学深圳国际研究生院海洋工程研究院副院长，研究领域为海洋生态与环境。<br>
+            <span class="en-line">Prof. Yong Wang is a doctoral supervisor and Vice Dean of the Institute of Ocean Engineering at Tsinghua SIGS. His research focuses on marine ecology and environment.</span>
+          </p>
+          <div class="bio-grid">
+            <article>
+              <span>教育经历 Education</span>
+              <strong>香港大学生物信息学博士<br><em>Ph.D. in Bioinformatics, The University of Hong Kong</em></strong>
+              <p>此前分别在浙江大学、兰州大学获得相关学位背景。</p>
+            </article>
+            <article>
+              <span>研究方向 Research Focus</span>
+              <strong>深海微生物生态与原位监测<br><em>Deep-sea microbial ecology & in-situ monitoring</em></strong>
+              <p>长期从事深海环境微生物基因组学研究和原位生态监测设备研发。</p>
+            </article>
+            <article>
+              <span>科研平台 Platform</span>
+              <strong>深圳市海洋生态前沿技术重点实验室<br><em>Marine Ecology Frontier Technology Key Laboratory of Shenzhen</em></strong>
+              <p>围绕海洋生态原位监测、基因功能挖掘、碳汇与污染检测等方向开展研究。</p>
+            </article>
+            <article>
+              <span>联系方式 Contact</span>
+              <strong><a href="mailto:wangyong@sz.tsinghua.edu.cn">wangyong@sz.tsinghua.edu.cn</a></strong>
+              <p>深圳市南山区西丽大学城清华海洋楼 1406。</p>
+            </article>
+          </div>
+          <a class="button profile-link" href="https://ioe.sigs.tsinghua.edu.cn/2022/0427/c4327a53817/page.htm" target="_blank" rel="noopener">查看导师官方主页 · Official Profile ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-kv">
+        <p class="eyebrow">About the Lab</p>
+        <h2>从深海现场到基因组数据的交叉研究体系 <span>From deep-sea fieldwork to genomic insights</span></h2>
+      </div>
+      <div class="about-grid">
+        <article class="text-card large">
+          <h3>课题组简介 <span>Lab Overview</span></h3>
+          <p>
+            清华王勇课题组聚焦深海、深渊、冷泉、热液等极端环境中的微生物群落结构、功能基因、生态互作与环境适应机制。<br><span class="en-line">The lab investigates microbial community structure, functional genes, ecological interactions and environmental adaptation in deep-sea, hadal, cold seep and hydrothermal systems.</span>
+          </p>
+          <p>
+            团队强调“原位观测 + 多组学解析 + 装备研发”的闭环路线，通过深海原位采样、原位培养、核酸提取与环境传感装备，提高深海生命过程观测的真实性与连续性。<br><span class="en-line">We build an integrated workflow of in-situ observation, multi-omics analysis and instrument development for more authentic and continuous deep-sea ecological observations.</span>
+          </p>
+        </article>
+        <article class="text-card">
+          <span class="number">01</span>
+          <h3>真实环境 <span>In-situ Reality</span></h3>
+          <p>减少采样上浮过程中的压力、温度和氧化还原扰动，尽可能保留微生物原位状态。<br><span class="en-line">Minimizing pressure, temperature and redox disturbances during sample recovery.</span></p>
+        </article>
+        <article class="text-card">
+          <span class="number">02</span>
+          <h3>交叉技术 <span>Interdisciplinary Tools</span></h3>
+          <p>结合海洋工程、环境传感、生物信息学、微生物组学和生态模型。<br><span class="en-line">Combining ocean engineering, environmental sensing, bioinformatics, microbiomics and ecological modeling.</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Research Themes</p>
+          <h2>研究方向 <span>Research Themes</span></h2>
+        </div>
+        <p>围绕“深海生命如何存在、如何作用、如何被观测”三个层次展开。<br><span class="en-line">How deep-sea life exists, functions and can be observed.</span></p>
+      </div>
+      <div class="theme-grid">
+        <article class="theme-card">
+          <span class="theme-index">01</span>
+          <div class="theme-title">
+            <h3>深海微生物生态学</h3>
+            <p>Deep-sea Microbial Ecology</p>
+          </div>
+          <div class="theme-desc">
+            <p class="theme-desc-cn">分析深海和深渊环境中的微生物多样性、生态位分化、代谢潜能与极端适应。</p>
+            <p class="theme-desc-en">Microbial diversity, niche differentiation, metabolic potential and extreme-environment adaptation.</p>
+          </div>
+        </article>
+        <article class="theme-card">
+          <span class="theme-index">02</span>
+          <div class="theme-title">
+            <h3>原位生态监测装备</h3>
+            <p>In-situ Observation Systems</p>
+          </div>
+          <div class="theme-desc">
+            <p class="theme-desc-cn">研发深海原位过滤、固定、核酸提取、成像和环境传感装备。</p>
+            <p class="theme-desc-en">In-situ filtration, fixation, nucleic-acid extraction, imaging and environmental sensing platforms.</p>
+          </div>
+        </article>
+        <article class="theme-card">
+          <span class="theme-index">03</span>
+          <div class="theme-title">
+            <h3>元素循环与污染过程</h3>
+            <p>Element Cycling & Pollution</p>
+          </div>
+          <div class="theme-desc">
+            <p class="theme-desc-cn">聚焦碳、氮、硫、砷、汞等元素在海洋沉积物和水体中的微生物转化。</p>
+            <p class="theme-desc-en">Microbial transformations of carbon, nitrogen, sulfur, arsenic and mercury in marine systems.</p>
+          </div>
+        </article>
+        <article class="theme-card">
+          <span class="theme-index">04</span>
+          <div class="theme-title">
+            <h3>海洋基因功能挖掘</h3>
+            <p>Marine Gene Discovery</p>
+          </div>
+          <div class="theme-desc">
+            <p class="theme-desc-cn">通过宏基因组、宏转录组和功能验证，挖掘极端环境微生物资源。</p>
+            <p class="theme-desc-en">Metagenomic, metatranscriptomic and functional validation for novel marine microbial resources.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Results</p>
+          <h2>科研成果滚动播放 <span>Featured Publications Carousel</span></h2>
+        </div>
+        <p>轮播内容来自公开报道和成果数据源，支持自动播放、手动切换和移动端滑动浏览。<br><span class="en-line">The carousel is powered by public reports and a structured achievements data file.</span></p>
+      </div>
+
+      <div class="research-tech-strip" aria-label="Research pipeline">
+        <div>
+          <b>01</b>
+          <span>Field Sampling</span>
+          <em>深海现场采样</em>
+        </div>
+        <div>
+          <b>02</b>
+          <span>In-situ Fixation</span>
+          <em>原位固定保存</em>
+        </div>
+        <div>
+          <b>03</b>
+          <span>Multi-omics</span>
+          <em>多组学解析</em>
+        </div>
+        <div>
+          <b>04</b>
+          <span>Ecological Insight</span>
+          <em>生态机制认知</em>
+        </div>
+      </div>
+
+      <div class="carousel" data-carousel>
+        <div class="carousel-stage">
+          <div class="carousel-slides" data-slides></div>
+        </div>
+        <div class="carousel-tools">
+          <button type="button" data-prev aria-label="上一项">←</button>
+          <div class="carousel-dots" data-dots></div>
+          <button type="button" data-next aria-label="下一项">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section live-section" id="live">
+      <div class="live-header">
+        <div>
+          <p class="eyebrow">Live Updates</p>
+          <h2>最新成果动态<br><span>Latest Updates</span></h2>
+        </div>
+      </div>
+
+      <div class="filter-bar" data-filter-bar>
+        <button class="active" data-filter="全部">全部 All</button>
+        <button data-filter="科研进展">科研进展 Research</button>
+        <button data-filter="平台建设">平台建设 Platform</button>
+        <button data-filter="合作成果">合作成果 Collaboration</button>
+      </div>
+
+      <div class="news-grid" data-news-grid></div>
+    </section>
+
+    <section class="section platform" id="platform">
+      <div class="platform-card">
+        <p class="eyebrow">Research Platform</p>
+        <h2>深圳市海洋生态前沿技术重点实验室 <span>Marine Ecology Frontier Technology Key Laboratory of Shenzhen</span></h2>
+        <p>
+          重点实验室聚焦海洋生态原位监测、海洋基因功能挖掘、海洋碳汇与污染检测、水下软体机器人探测等方向，建设从深海现场到实验室解析的技术链条。<br><span class="en-line">The platform connects in-situ marine ecological monitoring, gene function discovery, carbon sink and pollution detection, and underwater robotic exploration.</span>
+        </p>
+        <div class="tags">
+          <span>原位监测</span><span>深海传感</span><span>微生物组学</span><span>碳汇检测</span><span>水下机器人</span>
+        </div>
+      </div>
+      <div class="image-card">
+        <img src="https://ioe.sigs.tsinghua.edu.cn/_upload/article/images/f2/95/78daa67d4a44b41297ce68c7a62a/98c95352-8638-4a8f-809c-31ae672d84b5.png" alt="深圳市海洋生态前沿技术重点实验室空间图片" loading="lazy" />
+        <p>图源：清华大学深圳国际研究生院海洋工程研究院公开报道</p>
+      </div>
+    </section>
+
+    <section class="section join" id="join">
+      <div class="join-card">
+        <p class="eyebrow">Join Us</p>
+        <h2>欢迎有深海科学与工程交叉背景的同学加入 <span>Join Our Interdisciplinary Team</span></h2>
+        <p>适合生态学、生物学、海洋科学、环境科学、仪器科学、机械电子、机器人、生物信息学、数据科学等背景。<br><span class="en-line">We welcome students and scholars with backgrounds in ecology, biology, ocean science, environmental science, instrumentation, robotics, bioinformatics and data science.</span></p>
+        <div class="join-list">
+          <span>博士 / 硕士研究生 · PhD / Master</span>
+          <span>博士后 · Postdoc</span>
+          <span>科研助理 · Research Assistant</span>
+          <span>跨学科合作 · Collaboration</span>
+        </div>
+        <a class="button primary" href="mailto:wangyong@sz.tsinghua.edu.cn?subject=清华王勇课题组申请咨询">发送申请咨询邮件 · Contact Us</a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>联系方式 <span>Contact</span></h2>
+        <dl class="contact-list">
+          <div><dt>邮箱 Email</dt><dd><a href="mailto:wangyong@sz.tsinghua.edu.cn">wangyong@sz.tsinghua.edu.cn</a></dd></div>
+          <div><dt>地址 Address</dt><dd>深圳市南山区西丽大学城清华海洋楼 1406</dd></div>
+          <div><dt>机构 Affiliation</dt><dd>清华大学深圳国际研究生院海洋工程研究院</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> 清华王勇课题组 · Deep-sea Microbial Ecology Lab</p>
+    <a href="#home">返回顶部 Back to Top ↑</a>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
